@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f4f0e8">
+<meta name="description" content="A more human way to meet a brand. Compare two creative stories, share a preference, and get back to what you came for.">
+<title>Ad Faceoff — A better kind of ad break</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<div class="app-shell">
+<header class="topbar">
+<a class="brand-lockup" href="#experience"><span class="brand-mark"><i></i><i></i></span><span>adfaceoff<span class="brand-dot">.</span></span></a>
+<nav><button class="nav-link active" data-view="experience">The experience</button><button class="nav-link" data-view="insights">For brands <span class="nav-arrow">↗</span></button></nav>
+<div class="topbar-note"><span class="live-dot"></span> A more human ad break</div>
+</header>
+<main>
+<section id="experience" class="view active-view">
+<div class="intro-wrap">
+<div class="intro-copy"><div class="eyebrow"><span class="eyebrow-line"></span> A SPONSORED PAUSE · <span id="timer-label">18 SECONDS</span></div>
+<h1>Two little escapes.<br><em>One honest choice.</em></h1>
+<p class="intro-text">Meet two imagined hydration brands through the worlds they create. Stay with both for a moment, tell us what speaks to you, then carry on to something good.</p></div>
+<div class="exchange-note"><span class="exchange-icon">✳</span><div><strong>Your time for a better signal.</strong><br><span>Your answer is shared with the advertiser in aggregate.</span></div></div>
+</div>
+<section class="faceoff-section">
+<div class="section-topline"><div><span class="section-index">01</span><span class="section-title">THE FACE-OFF</span></div><div class="exposure-status"><span class="status-pip"></span><span id="exposure-status">Take in both stories</span></div></div>
+<div class="timer-track"><div id="timer-progress"></div></div>
+<div class="ad-grid">
+<article class="ad-card"><div class="art-window daybreak-art"><div class="art-grain"></div><div class="sun-disc"></div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="citrus citrus-large"></div><div class="citrus citrus-small"></div><div class="trail-line"></div><div class="art-caption">GOOD THINGS HAPPEN<br>ON THE WAY THERE<small>FIELD NOTES · 01</small></div><div class="can can-daybreak"><span class="can-top"></span><span class="can-brand">D<span>·</span>B</span><span class="can-flavor">CITRUS<br>SALT<br>SPARKLER</span><span class="can-foot">35 CAL · 12 OZ</span></div><div class="art-stamp">TAKE<br>THE<br>LONG<br>WAY</div></div>
+<div class="ad-copy"><div class="ad-brand-row"><span class="brand-symbol db-symbol">D</span><div><div class="brand-name">DAYBREAK</div><div class="product-name">Citrus Salt Sparkler</div></div><span class="creative-label">AD A</span></div><h2>Make room for<br>the longer way home.</h2><p>A bright citrus fizz with sea salt and a little lift for the detour that became the best part of the day.</p><div class="ad-detail"><span>✳</span> CITRUS · SEA SALT · 35 CAL</div><div class="ad-cta">Follow the sun <span>↗</span></div></div></article>
+<article class="ad-card"><div class="art-window milemark-art"><div class="art-grain"></div><div class="map-grid"></div><div class="moon-disc"></div><div class="mint-leaf leaf-one"></div><div class="mint-leaf leaf-two"></div><div class="map-route"><span class="route-dot"></span></div><div class="art-caption">WHEN THE DAY<br>OPENS BACK UP<small>ROUTE LOG · 02</small></div><div class="can can-milemark"><span class="can-top"></span><span class="can-brand">MILE<br>MARK</span><span class="can-flavor">LIME +<br>MINT<br>HYDRATION</span><span class="can-foot">ZERO ADDED SUGAR</span></div><div class="art-stamp mm-stamp">FIND<br>YOUR<br>SECOND<br>WIND</div></div>
+<div class="ad-copy"><div class="ad-brand-row"><span class="brand-symbol mm-symbol">M</span><div><div class="brand-name">MILEMARK</div><div class="product-name">Lime + Mint Hydration</div></div><span class="creative-label">AD B</span></div><h2>Find your<br>second wind.</h2><p>Cool lime, fresh mint, and a clean electrolyte blend for the moment your afternoon starts to open up.</p><div class="ad-detail"><span>✦</span> LIME · MINT · ZERO ADDED SUGAR</div><div class="ad-cta">Take the next turn <span>↗</span></div></div></article>
+</div>
+<section id="question-panel" class="question-panel locked">
+<div class="question-top"><div><span class="section-index">02</span><span class="section-title">YOUR INSTINCT</span></div><span id="question-lock" class="lock-note">THE CHOICE OPENS AFTER THE STORIES</span></div>
+<div class="question-content"><div class="question-prompt"><span class="mini-eyebrow">A QUICK GUT CHECK</span><h2>Which product would<br>you be more likely to try?</h2><p>Choose the one that fits you, or neither. This is your stated preference, not a promise to buy.</p></div>
+<form id="response-form"><div class="choice-row"><button type="button" class="choice-button" data-choice="A"><span class="choice-letter">A</span><span>Daybreak</span><span class="choice-check">✓</span></button><button type="button" class="choice-button" data-choice="B"><span class="choice-letter">B</span><span>Milemark</span><span class="choice-check">✓</span></button><button type="button" class="choice-button choice-neither" data-choice="neither"><span class="choice-letter">—</span><span>Neither</span><span class="choice-check">✓</span></button></div>
+<div class="reason-wrap"><label for="reason-select">What caught your attention most?</label><select id="reason-select" required><option value="" selected disabled>Choose one reason</option><option value="visual">The visual world</option><option value="story">The story or feeling</option><option value="benefits">The product benefits</option><option value="brand">The brand personality</option></select></div>
+<button id="submit-response" class="submit-button" type="submit" disabled>Choose an ad to continue <span>↗</span></button><p class="privacy-footnote">No name or contact details are collected in this demo. Results are shown in aggregate.</p></form></div>
+</section>
+<div id="content-unlocked" class="content-unlocked hidden"><div class="unlocked-kicker"><span>✳</span> COMPARISON COMPLETE</div><h2 id="unlocked-title">Your next little escape</h2><p id="unlocked-copy"></p><button class="content-button" id="reset-demo">Try another face-off <span>↻</span></button></div>
+<div id="app-status" class="app-status" role="status" aria-live="polite"></div>
+</section>
+<footer class="page-footer"><span>AD FACEOFF <span class="footer-sep">/</span> A MORE HUMAN AD BREAK</span><span>DEMO CREATIVE · FICTIONAL BRANDS · DIRECTIONAL SIGNALS</span></footer>
+</section>
+<section id="insights" class="view">
+<div class="dashboard-header"><div><div class="eyebrow"><span class="eyebrow-line"></span> BRAND STUDIO · LIVE RESPONSE</div><h1>See what <em>stays with them.</em></h1><p>Preference signals from the side-by-side story. Totals update live as people respond.</p></div><div class="campaign-select"><span class="mini-eyebrow">ACTIVE CREATIVE TEST</span><strong>A little refresh</strong><span>SPARKLING HYDRATION · DEMO</span></div></div>
+<div class="dashboard-grid"><article class="metric-card total-card"><span class="metric-label">COMPLETED FACE-OFFS</span><strong id="metric-total">0</strong><span class="metric-sub"><span class="live-dot"></span> live responses</span></article><article class="metric-card"><span class="metric-label">DAYBREAK · AD A</span><strong id="metric-a">0<span class="percent">%</span></strong><span class="metric-sub">Stated preference</span></article><article class="metric-card"><span class="metric-label">MILEMARK · AD B</span><strong id="metric-b">0<span class="percent">%</span></strong><span class="metric-sub">Stated preference</span></article><article class="metric-card"><span class="metric-label">NEITHER</span><strong id="metric-neither">0<span class="percent">%</span></strong><span class="metric-sub">No clear fit</span></article></div>
+<div class="insights-lower"><article class="insight-panel"><div class="panel-heading"><div><span class="mini-eyebrow">THE HEAD-TO-HEAD</span><h2>Which story landed?</h2></div><span class="live-pill"><i></i> LIVE</span></div><div class="bar-labels"><span>DAYBREAK <b id="bar-a-label">0%</b></span><span>MILEMARK <b id="bar-b-label">0%</b></span></div><div class="split-bar"><div id="bar-a"></div><div id="bar-b"></div></div><div class="neither-caption"><span>Neither selected</span><b id="bar-neither-label">0%</b></div><div class="average-row"><span>Average time with both stories</span><strong id="metric-time">—</strong></div></article>
+<article class="insight-panel"><div class="panel-heading"><div><span class="mini-eyebrow">THE WHY BEHIND THE PICK</span><h2>What caught attention?</h2></div><span class="reason-count" id="reason-count">0 picks</span></div><div id="reason-bars" class="reason-bars"></div></article></div>
+<div class="insight-note"><span>ⓘ</span><p>These results are directional, self-reported preferences from demo participants. They do not measure purchases or represent a full consumer population.</p></div>
+<footer class="page-footer"><span>AD FACEOFF <span class="footer-sep">/</span> BRAND STUDIO</span><span>DEMO DATA · AGGREGATED INSIGHTS</span></footer>
+</section>
+</main></div>
+<script src="./config.js"></script><script type="module" src="./app.js"></script>
+</body></html>
